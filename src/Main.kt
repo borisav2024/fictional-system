@@ -12,5 +12,6 @@ fun main() {
         println("i = $i")
         println("i = $i")
         println("i = $i")
+        println("i = $i")
     }
 }
